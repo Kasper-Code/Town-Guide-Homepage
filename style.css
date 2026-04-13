@@ -1,0 +1,117 @@
+@font-face {
+    font-family: "Flowers of Summer";
+    src: url("fonts/Flowers\ of\ Summer\ Personal\ Use.ttf");
+    font-weight: 600;
+}
+@font-face{
+    font-family: "Spidey";
+    src: url("./fonts/CombackHomeRegular-jEMd9.ttf");
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+/* Hero section styling starts */
+#hero-section{
+    display: flex;
+    height: 600px;
+    background-image: url(./images/town.jpg);
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Flowers of Summer";
+}
+.hero-section-title{
+    height: 130px;
+    width: 400px;
+    background-color: #C1A63F;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 80px;
+}
+.hero-section-hook{
+    height: 39px;
+    width: 504px;
+    background-color: #D0BFAD;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Activities section styling starts */
+#activities-section{
+    height: 450px;
+    background-color: #F1FAEE;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#activities-section-title{
+    padding-top: 20px;
+    text-align: center;
+}
+#activities-wrapper{
+    display: flex;
+    justify-content: space-evenly;
+}
+.activity{
+    height: 350px;
+    width: 400px;
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+.activity-img{
+    height: 180px;
+    width: 180px;
+    border-radius: 500px;
+}
+p{
+    padding: 20px;
+}
+
+/* guide-introduction-card-section starts*/
+#guide-introduction-card-section{
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.guide-introduction-card{
+    display: flex;
+    height: 300px;
+    width: 600px;
+    background-color: #A8DADC;
+    border-bottom: 5px solid #1D3557;
+    border-radius: 20px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.guide-introduction-wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 400px;
+    height: 250px;
+    text-align: center;
+}
+.guide-introduction-wrapper>h6{
+    font-family: "Spidey";
+    font-size: 40px;
+    font-weight: 100;
+}
+.guide-introduction-wrapper>h5{
+    font-size: 30px;
+}
+.guide-introduction-wrapper>p{
+    font-size: 22px;
+    font-style: italic;
+}
+.guide-introduction-card>img{
+        width: 150px;
+        border-radius: 20px;
+}
